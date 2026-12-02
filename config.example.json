@@ -1,0 +1,24 @@
+{
+  "_说明": "复制到 ~/.config/mailctl/accounts.json 并 chmod 600。更推荐直接运行 `mailctl account add`（密码交互输入，不回显）。密码字段可换成 password_cmd 或 password_env。",
+  "default_account": "work",
+  "accounts": {
+    "work": {
+      "email": "you@yourcompany.com",
+      "preset": "exmail",
+      "imap_host": "imap.exmail.qq.com",
+      "imap_port": 993,
+      "imap_security": "ssl",
+      "smtp_host": "smtp.exmail.qq.com",
+      "smtp_port": 465,
+      "smtp_security": "ssl",
+      "from_name": "你的名字",
+      "save_sent": "auto",
+      "password_env": "MAILCTL_PASSWORD_WORK",
+      "policy": {
+        "allow_send": true,
+        "allow_delete": false,
+        "max_bulk": 20
+      }
+    }
+  }
+}
